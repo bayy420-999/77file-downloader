@@ -19,7 +19,6 @@ classifiers = [
 keywords = ["feed", "reader", "tutorial"]
 dependencies = [
     "aiohttp",
-    "cloudscraper",
     "bs4"
 ]
 requires-python = ">=3.9"
